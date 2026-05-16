@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>ВАШ WEB - Создаем отличные сайты</title>
+    <meta name="description" content="Создание сайтов под ключ">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <div class="logo">🌐 ВАШ WEB</div>
+
+        <div class="nav-menu">
+            <a href="#slider">Главная</a>
+            <a href="#description">Услуги</a>
+            <a href="#why-us">Преимущества</a>
+            <a href="#portfolio">Портфолио</a>
+            <a href="#reviews">Отзывы</a>
+            <a href="#footer">Контакты</a>
+        </div>
+    </nav>
+
+    <div class="header-text">
+        <h1>Создаем отличные сайты</h1>
+        <p>Выполним ваш заказ на высшем уровне</p>
+
+        <!-- Таймер -->
+        <div class="timer">
+            ⏳ До конца акции осталось: <span id="time"></span>
+        </div>
+
+        <a href="#footer" class="btn-order">Заказать</a>
+    </div>
+</header>
+
+<main>
+    <div id="slider">
+        <div class="slide-img" style="background-image: url('https://picsum.photos/800/300?1')">
+            <span>Лендинги</span>
+        </div>
+
+        <div class="slide-img" style="background-image: url('https://picsum.photos/800/300?2')">
+            <span>Интернет-магазины</span>
+        </div>
+
+        <div class="slide-img" style="background-image: url('https://picsum.photos/800/300?3')">
+            <span>Корпоративные сайты</span>
+        </div>
+    </div>
+
+    <section id="description">
+        <h2>Что мы делаем</h2>
+        <p>
+            Создаем лендинги, корпоративные сайты, интернет-магазины
+            и веб-приложения любой сложности.
+        </p>
+    </section>
+
+    <section id="why-us">
+        <h2>Почему нас выбирают</h2>
+
+        <div class="cards">
+            <div class="card">✅ Современный дизайн</div>
+            <div class="card">✅ Адаптивность</div>
+            <div class="card">✅ Быстрые сроки</div>
+            <div class="card">✅ Гарантия качества</div>
+            <div class="card">✅ Поддержка</div>
+            <div class="card">✅ Индивидуальный подход</div>
+        </div>
+    </section>
+
+    <section id="portfolio">
+        <h2>Наши работы</h2>
+        <div class="portfolio-items">
+            <div class="item">Проект 1</div>
+            <div class="item">Проект 2</div>
+            <div class="item">Проект 3</div>
+        </div>
+    </section>
+
+    <section id="reviews">
+        <h2>Отзывы клиентов</h2>
+        <div class="review">"Отличная работа!"</div>
+        <div class="review">"Сайт сделали быстро и качественно"</div>
+        <div class="review">"Рекомендую!"</div>
+    </section>
+
+    <form>
+        <label for="formName">
+            <span id="nameMessage"></span>
+            <input id="formName" type="text" placeholder="Ваше имя" required>
+        </label>
+
+        <label for="formPhone">
+            <span id="phoneMessage"></span>
+            <input id="formPhone" type="tel" placeholder="Контактный телефон" required>
+        </label>
+
+        <label for="formAgreement">
+            <span id="agreementMessage"></span>
+            <input id="formAgreement" type="checkbox" checked>
+            Согласен на обработку переданных контактных данных
+        </label>
+
+        <button id="formButton" type="submit">ОТПРАВИТЬ</button>
+        
+    </form>
+
+    <div id="popUp">
+        <div>
+            <p class="big">Ваши данные отправлены!</p>
+            <p class="small">Кликните по экрану чтобы закрыть это уведомление</p>
+        </div>
+    </div>
+</main>
+
+<footer id="footer">
+    <h2>Контакты</h2>
+    <p>Email: info@yourweb.ru</p>
+    <p>Телефон: +7 777 000 00 00</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
